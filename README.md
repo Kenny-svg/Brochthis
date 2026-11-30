@@ -2,12 +2,6 @@
 
 Turn a company website into a short brochure for customers, investors, and recruits.
 
-The app follows the week 1 day 5 flow:
-
-1. Read the links on the company homepage.
-2. Ask the model which pages belong in a brochure, such as about, company, and careers.
-3. Read those pages and stream a short markdown brochure.
-
 ## Run
 
 ```bash
