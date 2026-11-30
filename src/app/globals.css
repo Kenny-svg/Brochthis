@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --paper: #f3ecdf;
+  --ink: #1c1712;
+  --sheet: #fffaf3;
+  --line: #e4d5c3;
+  --ember: #c4512c;
+  --muted: #6f6458;
+  --background: var(--paper);
+  --foreground: var(--ink);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-sheet: var(--sheet);
+  --color-line: var(--line);
+  --color-ember: var(--ember);
+  --color-muted: var(--muted);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-outfit);
+  --font-serif: var(--font-fraunces);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-outfit), sans-serif;
+}
+
+.brochure h1,
+.brochure h2,
+.brochure h3 {
+  margin-top: 1.4em;
+  margin-bottom: 0.35em;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.brochure h1 {
+  font-size: 2rem;
+}
+
+.brochure h2 {
+  font-size: 1.45rem;
+}
+
+.brochure h3 {
+  font-size: 1.15rem;
+}
+
+.brochure p,
+.brochure ul,
+.brochure ol {
+  margin: 0.75em 0;
+}
+
+.brochure ul,
+.brochure ol {
+  padding-left: 1.2em;
+}
+
+.brochure ul {
+  list-style: disc;
+}
+
+.brochure ol {
+  list-style: decimal;
+}
+
+.brochure a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--ember) 55%, transparent);
+  text-underline-offset: 4px;
+}
+
+.brochure strong {
+  font-weight: 650;
+}
+
+.caret {
+  display: inline-block;
+  width: 0.55ch;
+  height: 0.95em;
+  margin-left: 2px;
+  transform: translateY(2px);
+  background: var(--ember);
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  header,
+  form,
+  ol,
+  button {
+    display: none !important;
+  }
+
+  .sheet {
+    min-height: 0;
+    overflow: visible;
+    border: 0;
+    box-shadow: none;
+  }
+}
