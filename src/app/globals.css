@@ -2,12 +2,12 @@
 
 :root {
   color-scheme: light;
-  --paper: #f3ecdf;
-  --ink: #1c1712;
-  --sheet: #fffaf3;
-  --line: #e4d5c3;
-  --ember: #c4512c;
-  --muted: #6f6458;
+  --paper: #d7e6df;
+  --ink: #10211c;
+  --sheet: #f3f8f5;
+  --line: #b9cdc3;
+  --mark: #e23b28;
+  --muted: #4f675e;
   --background: var(--paper);
   --foreground: var(--ink);
 }
@@ -17,7 +17,7 @@
   --color-ink: var(--ink);
   --color-sheet: var(--sheet);
   --color-line: var(--line);
-  --color-ember: var(--ember);
+  --color-mark: var(--mark);
   --color-muted: var(--muted);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -74,7 +74,7 @@ body {
 
 .brochure a {
   text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--ember) 55%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--mark) 55%, transparent);
   text-underline-offset: 4px;
 }
 
@@ -88,7 +88,7 @@ body {
   height: 0.95em;
   margin-left: 2px;
   transform: translateY(2px);
-  background: var(--ember);
+  background: var(--mark);
   animation: blink 1s steps(1) infinite;
 }
 

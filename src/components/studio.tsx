@@ -97,7 +97,7 @@ export function Studio() {
       <div className="mx-auto grid w-full max-w-6xl gap-8 px-5 py-6 lg:grid-cols-[320px_minmax(0,1fr)] lg:items-start lg:px-8 lg:py-6">
         <div className="flex flex-col gap-8">
           <header>
-            <p className="text-xs font-semibold tracking-[0.28em] text-ember">BROCHTHIS</p>
+            <p className="text-xs font-semibold tracking-[0.28em] text-mark">BROCHTHIS</p>
             <h1 className="mt-2 font-serif text-[2.35rem] leading-[0.95] tracking-tight">
               A brochure from the website itself.
             </h1>
@@ -170,7 +170,7 @@ export function Studio() {
                   <span
                     className={`grid h-6 w-6 place-items-center rounded-full border text-xs ${
                       active || done
-                        ? "border-ember bg-ember text-sheet"
+                        ? "border-mark bg-mark text-sheet"
                         : "border-line text-muted"
                     }`}
                   >
@@ -184,7 +184,7 @@ export function Studio() {
 
           {status ? <p className="text-sm text-muted">{status}</p> : null}
           {error ? (
-            <p className="rounded-2xl border border-ember/30 bg-white/50 px-4 py-3 text-sm text-ember">
+            <p className="rounded-2xl border border-mark/30 bg-sheet/80 px-4 py-3 text-sm text-mark">
               {error}
             </p>
           ) : null}
@@ -205,12 +205,12 @@ export function Studio() {
 
         <section
           ref={sheetRef}
-          className="sheet relative min-h-[70vh] overflow-auto rounded-[28px] border border-line bg-sheet px-7 py-8 shadow-[0_30px_80px_rgba(70,42,18,0.08)] sm:px-12 sm:py-12"
+          className="sheet relative min-h-[70vh] overflow-auto rounded-[28px] border border-line bg-sheet px-7 py-8 shadow-[0_30px_80px_rgba(16,33,28,0.1)] sm:px-12 sm:py-12"
           aria-live="polite"
         >
           <div className="mb-8 flex items-start justify-between gap-4 border-b border-line pb-6">
             <div>
-              <p className="text-xs font-semibold tracking-[0.22em] text-ember">BROCHURE</p>
+              <p className="text-xs font-semibold tracking-[0.22em] text-mark">BROCHURE</p>
               <h2 className="mt-2 font-serif text-4xl leading-none tracking-tight sm:text-5xl">{title}</h2>
             </div>
             <div className="flex gap-2">
@@ -281,7 +281,7 @@ function ToneButton({
       onClick={onClick}
       aria-pressed={selected}
       className={`rounded-2xl border px-3 py-2.5 text-left transition-colors ${
-        selected ? "border-ink bg-white" : "border-line bg-transparent hover:border-ink/30"
+        selected ? "border-ink bg-sheet" : "border-line bg-transparent hover:border-ink/30"
       }`}
     >
       <span className="block text-sm font-medium">{label}</span>
